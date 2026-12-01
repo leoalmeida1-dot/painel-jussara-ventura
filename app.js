@@ -78,8 +78,7 @@ document.getElementById("mTlInput").addEventListener("keydown",function(e){if(e.
 function kpis(){var d=T.filter(function(t){return t.status==="Concluído"}).length,p=Math.round(d/(T.length||1)*100);
 var abertas=T.filter(function(t){return t.status!=="Concluído"&&t.status!=="Cancelado"}).length;
 document.getElementById("kOpen").textContent=abertas;
-document.getElementById("k05").textContent=T.filter(function(t){return t.deadline==="05/11/2026"}).length;
-document.getElementById("k12").textContent=T.filter(function(t){return t.deadline==="12/11/2026"}).length;
+if(typeof telaPts==="function")telaPts();
 document.getElementById("kDone").textContent=d;
 document.getElementById("kPct").textContent=p+"% pronto";
 var falta=T.filter(function(t){return t.status!=="Concluído"&&precisaAtencao(t)}).length;
@@ -260,6 +259,7 @@ else if(view==="reuniao"){document.getElementById("vReuniao").classList.remove("
 else if(view==="lembretes"){document.getElementById("vLembretes").classList.remove("hidden");if(typeof renderLembretes==="function")renderLembretes()}
 else if(view==="notif"){document.getElementById("vNotif").classList.remove("hidden");if(typeof renderNotificacoes==="function")renderNotificacoes();if(typeof renderNotifBadge==="function")renderNotifBadge()}
 else{document.getElementById("vPauta").classList.remove("hidden");pauta(l)}}
+if(window.__VIEW_INICIAL){view=window.__VIEW_INICIAL;try{var _qb=document.querySelector('button[data-v="'+view+'"]');if(_qb){document.querySelectorAll("button[data-v]").forEach(function(b){b.classList.remove("bg-white","text-slate-900","shadow-sm","font-bold")});_qb.classList.add("bg-white","text-slate-900","shadow-sm","font-bold")}}catch(e){}}
 function toggle(id){var t=T.filter(function(x){return x.id===id})[0];if(!t)return;var de=t.status;t.status=t.status==="Concluído"?"Em Andamento":"Concluído";logTl(id,"Status: "+de+" → "+t.status),logEv({faca:"mudou status",id:id,acao:t.title,campo:"Status",de:de,para:t.status});salvar();render();toast(t.title.slice(0,28)+"… → "+t.status,"ok")}
 
 /* ---------- CHAT ---------- */

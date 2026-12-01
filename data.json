@@ -16,7 +16,7 @@
   {
    "id": "ACT-02",
    "topicNumber": 2,
-   "topicTitle": "Projeto Sonhos — Sítio Santa Terra (João)",
+   "topicTitle": "Sonhos — Sítio Santa Terra: roteiro dos 3 atos",
    "area": "Sonhos",
    "title": "Estruturar apresentação executiva dos 3 atos do formato cênico",
    "assignee": "Tchuco",
@@ -29,7 +29,7 @@
   {
    "id": "ACT-03",
    "topicNumber": 3,
-   "topicTitle": "Projeto Sonhos — Luana (Torneio RJ e Viagem Internacional)",
+   "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
    "area": "Sonhos",
    "title": "Contratação de cinegrafista tenista e suporte audiovisual no RJ",
    "assignee": "EDC",
@@ -42,7 +42,7 @@
   {
    "id": "ACT-04",
    "topicNumber": 3,
-   "topicTitle": "Projeto Sonhos — Luana (Torneio RJ e Viagem Internacional)",
+   "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
    "area": "Sonhos",
    "title": "Defender e aprovar aporte suplementar (R$ 8k a R$ 8,5k) na Diretoria",
    "assignee": "Léo",
@@ -55,7 +55,7 @@
   {
    "id": "ACT-05",
    "topicNumber": 3,
-   "topicTitle": "Projeto Sonhos — Luana (Torneio RJ e Viagem Internacional)",
+   "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
    "area": "Sonhos",
    "title": "Viabilizar produtos Jussara MaxPro para a bagagem da viagem aos EUA",
    "assignee": "Messias",
@@ -68,33 +68,33 @@
   {
    "id": "ACT-06",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Alinhar com Sabino e Marquinho a avaliação e mentoria técnica",
+   "title": "Alinhar com Sabino e Marquinhos a avaliação e mentoria técnica",
    "assignee": "Messias / Léo",
    "deadline": "11/11/2026",
    "priority": "Média",
    "status": "Concluído",
-   "context": "Alinhar com o Marquinhos Sabino (professor de bateria da Malu no Projeto Guri) a avaliação técnica e o caminho do instrumento.",
-   "notes": "Reunião feita pelo Messias com o Marquinhos em 11/11/2026. Ele aprovou o caminho proposto (dar uma bateria à Malu) e disse que pode ser um kit simples; vai indicar o modelo de melhor custo-benefício e considera o dimensionamento da Fischer muito elevado (não precisa de R$ 15 mil). Concorda com apresentação final de 2 a 3 músicas em ambiente controlado. Vai enviar proposta de aulas em 2 cenários entre 13/11 e 16/11. Não vê oposição a um segundo professor (diversidade de visão). Ata: artifacts/ata-sonhos-reuniao-messias-marquinhos-1111.md"
+   "context": "Alinhar com o Marquinhoss Sabino (professor de bateria da Malu no Projeto Guri) a avaliação técnica e o caminho do instrumento.",
+   "notes": "Reunião feita pelo Messias com o Marquinhoss em 11/11/2026. Ele aprovou o caminho proposto (dar uma bateria à Malu) e disse que pode ser um kit simples; vai indicar o modelo de melhor custo-benefício e considera o dimensionamento da Fischer muito elevado (não precisa de R$ 15 mil). Concorda com apresentação final de 2 a 3 músicas em ambiente controlado. Vai enviar proposta de aulas em 2 cenários entre 13/11 e 16/11. Não vê oposição a um segundo professor (diversidade de visão). Ata: artifacts/ata-sonhos-reuniao-messias-marquinhos-1111.md"
   },
   {
    "id": "ACT-07",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Definir local do desafio musical (Sondar Fadu e estúdio Beto Eliezé)",
+   "title": "Definir local do desafio musical (Sondar Fadul e estúdio Beto Eliezé)",
    "assignee": "Léo",
    "deadline": "10/11/2026",
    "priority": "Alta",
    "status": "Concluído",
-   "context": "Definir onde Malu vai tocar e com quem: avaliar mentoria com Fadu e apresentação no estúdio de Beto Eliezé (Cristais Paulista).",
-   "notes": "Definido em 05/11 e confirmado em 10/11 com o Fadul: gravação final no estúdio do Beto Eliezé (amigo de Laércio). Fadul aceitou ser mentor da Malu e se ofereceu para articular o contato com o Beto e viabilizar 2 imersões no estúdio. Formato: show com repertório dos Beatles, gravado. Quem dá aula continua sendo o Marquinhos — a mentoria é camada separada."
+   "context": "Definir onde Malu vai tocar e com quem: avaliar mentoria com Fadul e apresentação no estúdio de Beto Eliezé (Cristais Paulista).",
+   "notes": "Definido em 05/11 e confirmado em 10/11 com o Fadull: gravação final no estúdio do Beto Eliezé (amigo de Laércio). Fadull aceitou ser mentor da Malu e se ofereceu para articular o contato com o Beto e viabilizar 2 imersões no estúdio. Formato: show com repertório dos Beatles, gravado. Quem dá aula continua sendo o Marquinhoss — a mentoria é camada separada."
   },
   {
    "id": "ACT-08",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Contatar Pinguim e fabricantes alternativos de bateria",
    "assignee": "Messias",
@@ -107,7 +107,7 @@
   {
    "id": "ACT-09",
    "topicNumber": 5,
-   "topicTitle": "Projeto Sonhos — Francisco (Criação de Conteúdo e Robótica)",
+   "topicTitle": "Sonhos — Francisco: robótica e Uberlândia",
    "area": "Sonhos",
    "title": "Matrícula no Mundo Lúdico, kit creator e entrega de mochila com carta",
    "assignee": "Messias",
@@ -120,7 +120,7 @@
   {
    "id": "ACT-10",
    "topicNumber": 5,
-   "topicTitle": "Projeto Sonhos — Francisco (Criação de Conteúdo e Robótica)",
+   "topicTitle": "Sonhos — Francisco: robótica e Uberlândia",
    "area": "Sonhos",
    "title": "Articular visita institucional aos professores de Robótica do SESI",
    "assignee": "Messias",
@@ -133,7 +133,7 @@
   {
    "id": "ACT-11",
    "topicNumber": 6,
-   "topicTitle": "Projeto Sonhos — Governança Jurídica e Alvarás",
+   "topicTitle": "Sonhos — autorizações judiciais dos menores",
    "area": "Sonhos",
    "title": "Jurídico da Jussara protocolar os pedidos judiciais de autorização",
    "assignee": "Jurídico",
@@ -185,7 +185,7 @@
   {
    "id": "ACT-15",
    "topicNumber": 9,
-   "topicTitle": "Linha Jussara MaxPro — Embalagem UHT (Tetra Pak)",
+   "topicTitle": "MaxPro — embalagem e prova de cor",
    "area": "MaxPro",
    "title": "Validar envio definitivo de arquivos e prova de cor na Tetra Pak",
    "assignee": "Messias",
@@ -198,7 +198,7 @@
   {
    "id": "ACT-16",
    "topicNumber": 10,
-   "topicTitle": "Canais de Venda e E-commerce (Mercado Livre e Amazon)",
+   "topicTitle": "MaxPro — Mercado Livre e canais digitais",
    "area": "MaxPro",
    "title": "Desenvolver conjunto de imagens e criativos para Mercado Livre",
    "assignee": "Ventura",
@@ -237,7 +237,7 @@
   {
    "id": "ACT-19",
    "topicNumber": 13,
-   "topicTitle": "Gestão de Influenciadores (Squad MaxPro e Renovações)",
+   "topicTitle": "Influenciadores — Mel, Nathalia e squad",
    "area": "Influência",
    "title": "Formalizar contrato anual com a criadora Mel (R$ 4k/mês com MaxPro)",
    "assignee": "Paulo",
@@ -250,7 +250,7 @@
   {
    "id": "ACT-20",
    "topicNumber": 13,
-   "topicTitle": "Gestão de Influenciadores (Squad MaxPro e Renovações)",
+   "topicTitle": "Influenciadores — Mel, Nathalia e squad",
    "area": "Influência",
    "title": "Aprovar e despachar squad de influenciadores e criadores de conteúdo",
    "assignee": "Paulo",
@@ -263,7 +263,7 @@
   {
    "id": "ACT-21",
    "topicNumber": 13,
-   "topicTitle": "Gestão de Influenciadores (Squad MaxPro e Renovações)",
+   "topicTitle": "Influenciadores — Mel, Nathalia e squad",
    "area": "Influência",
    "title": "Providenciar presente institucional da Jussara para novo irmão do João Miguel",
    "assignee": "Messias",
@@ -276,7 +276,7 @@
   {
    "id": "ACT-22",
    "topicNumber": 14,
-   "topicTitle": "Projeto A Vida Pede Leite (SPRIM) — Visitação e Cenografia (24/11)",
+   "topicTitle": "SPRIM — evento das nutricionistas",
    "area": "SPRIM",
    "title": "Apresentar projeto de cenografia aramada e arte dos adereços interativos",
    "assignee": "Tchuco / Ventura",
@@ -289,7 +289,7 @@
   {
    "id": "ACT-23",
    "topicNumber": 14,
-   "topicTitle": "Projeto A Vida Pede Leite (SPRIM) — Visitação e Cenografia (24/11)",
+   "topicTitle": "SPRIM — evento das nutricionistas",
    "area": "SPRIM",
    "title": "Formalizar entrega de insumos e especificações para a Chef Heleni",
    "assignee": "Danilo",
@@ -341,7 +341,7 @@
   {
    "id": "ACT-27",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
    "title": "Estruturar o esqueleto preliminar do Planejamento Anual Jussara 2027",
    "assignee": "Léo",
@@ -354,7 +354,7 @@
   {
    "id": "CAD-01",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Institucional",
    "title": "Mascote 3D — lâminas executivas (expressões, manchas, cabelo) p/ Laércio",
    "assignee": "Tchuco / Ventura",
@@ -367,7 +367,7 @@
   {
    "id": "CAD-02",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "MaxPro",
    "title": "Corrida Irmãos Patrocínio — consolidar registros e balanço de sell-out",
    "assignee": "Gabriel / Messias",
@@ -380,7 +380,7 @@
   {
    "id": "CAD-03",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Sonhos",
    "title": "Sonhos — versão final do 1º episódio para validação das famílias e da diretoria",
    "assignee": "Felipe / EDC",
@@ -393,7 +393,7 @@
   {
    "id": "CAD-04",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Sonhos",
    "title": "Lateral da embalagem Sonhos (Tetra Pak) — versão final da arte técnica",
    "assignee": "Ian / Ventura",
@@ -406,7 +406,7 @@
   {
    "id": "CAD-05",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Institucional",
    "title": "Movimento J — localizar o destinatário do kit retido",
    "assignee": "Paulo",
@@ -419,7 +419,7 @@
   {
    "id": "CAD-06",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Institucional",
    "title": "Movimento J — publicar as fotos dos kits nos stories",
    "assignee": "Ventura",
@@ -432,7 +432,7 @@
   {
    "id": "CAD-07",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Institucional",
    "title": "Juju Lovers — régua de relacionamento e critérios de elegibilidade",
    "assignee": "Paulo / Ventura",
@@ -445,7 +445,7 @@
   {
    "id": "CAD-08",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "MaxPro",
    "title": "Impulso — monitorar métricas e planejar a virada de mídia para MaxPro",
    "assignee": "Paulo / Messias",
@@ -458,7 +458,7 @@
   {
    "id": "CAD-09",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Sonhos",
    "title": "Sonhos — produção espontânea de conteúdo (grupo com desafios)",
    "assignee": "Bia (EDC)",
@@ -471,7 +471,7 @@
   {
    "id": "NOVO-01",
    "topicNumber": 32,
-   "topicTitle": "Operacional — rotina do Leo",
+   "topicTitle": "Rotina do Leo",
    "area": "Planejamento",
    "title": "Filtrar prioridades máximas da pauta",
    "assignee": "Carol",
@@ -484,7 +484,7 @@
   {
    "id": "NOVO-02",
    "topicNumber": 32,
-   "topicTitle": "Operacional — rotina do Leo",
+   "topicTitle": "Rotina do Leo",
    "area": "Planejamento",
    "title": "Verificar disponibilidade de Guilherme",
    "assignee": "A definir",
@@ -549,7 +549,7 @@
   {
    "id": "SON-01",
    "topicNumber": 6,
-   "topicTitle": "Projeto Sonhos — Governança Jurídica e Alvarás",
+   "topicTitle": "Sonhos — autorizações judiciais dos menores",
    "area": "Sonhos",
    "title": "Cobrar documentos de imagem e voz do Francisco (Wilker/Carine)",
    "assignee": "Joelma",
@@ -588,7 +588,7 @@
   {
    "id": "MAX-01",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Apresentar campanha de lançamento MaxPro para a equipe comercial",
    "assignee": "Léo / Ventura",
@@ -601,7 +601,7 @@
   {
    "id": "MAX-02",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Impulsionar redes sociais nas regiões dos clientes com negociação fechada",
    "assignee": "Ventura",
@@ -614,7 +614,7 @@
   {
    "id": "MAX-03",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Produzir e distribuir 40 kits MaxPro (20 influenciadores + 20 pessoas reais)",
    "assignee": "Messias / Ventura",
@@ -627,7 +627,7 @@
   {
    "id": "MAX-04",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Propor aula temática MaxPro em academia (Velocity ou estúdio spinning/hyrox)",
    "assignee": "Messias",
@@ -640,7 +640,7 @@
   {
    "id": "MAX-05",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Definir nome da família de produtos hiperproteicos (não usar 'Nutrition')",
    "assignee": "Ventura / Léo",
@@ -653,7 +653,7 @@
   {
    "id": "MAX-06",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Fechar entrada do MaxPro no Mercado Livre (canais até 16/12, vendas em janeiro)",
    "assignee": "Léo / Ventura",
@@ -666,7 +666,7 @@
   {
    "id": "MAX-07",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Incluir claim de proteína nas embalagens do leite (integral, semi, desnatado)",
    "assignee": "Ventura",
@@ -679,7 +679,7 @@
   {
    "id": "SPR-01",
    "topicNumber": 26,
-   "topicTitle": "SPRIM — Semana de 10/11 (cenografia, slides e vídeo Heleni)",
+   "topicTitle": "SPRIM — pós-evento e devolutiva",
    "area": "SPRIM",
    "title": "Gravar vídeo da Heleni em 2 versões (rede social + encerramento)",
    "assignee": "Paulo",
@@ -692,7 +692,7 @@
   {
    "id": "SON-04",
    "topicNumber": 27,
-   "topicTitle": "Projeto Sonhos — Pós-reunião 05/11",
+   "topicTitle": "Sonhos — jurídico e ajustes do contrato",
    "area": "Sonhos",
    "title": "Reunião Messias + Bruno Borges sobre questões contratuais e jurídicas",
    "assignee": "Messias / Bruno Borges",
@@ -705,20 +705,20 @@
   {
    "id": "GER-01",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
-   "title": "Montar esqueleto do Planejamento 2027 (reunião após Fadu)",
+   "title": "Montar esqueleto do Planejamento 2027 (reunião após Fadul)",
    "assignee": "Léo / Ventura",
    "deadline": "12/11/2026",
    "priority": "Alta",
    "status": "Concluído",
-   "context": "Com a agenda corrida, o planejamento 2027 ficou para depois da reunião com o Fadu. Preparar esqueleto preliminar para discussão na terça 10/11.",
+   "context": "Com a agenda corrida, o planejamento 2027 ficou para depois da reunião com o Fadul. Preparar esqueleto preliminar para discussão na terça 10/11.",
    "notes": "Duplicata de ACT-27 — consolidado em 06/11 a pedido do Messias. O esqueleto segue na ACT-27."
   },
   {
    "id": "GER-02",
    "topicNumber": 32,
-   "topicTitle": "Operacional — rotina do Leo",
+   "topicTitle": "Rotina do Leo",
    "area": "Planejamento",
    "title": "Emitir nota de dezembro da Ventura dentro de novembro",
    "assignee": "Léo",
@@ -731,7 +731,7 @@
   {
    "id": "GER-03",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Institucional",
    "title": "Avaliar Juju Lovers: ranking de cumprimento e liberação de kits",
    "assignee": "Paulo / Ventura",
@@ -744,7 +744,7 @@
   {
    "id": "GER-04",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Institucional",
    "title": "Revisar contrato da Mel (influenciadora) — renegociação em andamento",
    "assignee": "Paulo",
@@ -757,7 +757,7 @@
   {
    "id": "GER-05",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Institucional",
    "title": "Avaliar proposta da Personil (desafio de esteira no shopping)",
    "assignee": "Messias",
@@ -861,7 +861,7 @@
   {
    "id": "GER-06",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Notificar o time quando alguém alterar um card (alerta no painel + e-mail)",
    "assignee": "Lola",
@@ -874,7 +874,7 @@
   {
    "id": "GER-08",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Consolidar tópico Planejamento: fundir esqueletos duplicados e mover itens fora de escopo",
    "assignee": "Lola",
@@ -887,7 +887,7 @@
   {
    "id": "GER-09",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Orientar o time: áudio máx. 15 min (20MB) ou subir a transcrição",
    "assignee": "Léo",
@@ -900,7 +900,7 @@
   {
    "id": "GER-10",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Fazer tutorial do painel na reunião de abertura da semana que vem",
    "assignee": "Léo",
@@ -913,98 +913,98 @@
   {
    "id": "SON-05",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Fechar formato e frequência da mentoria do Fadul (semanal × quinzenal)",
+   "title": "Fechar formato e frequência da mentoria do Fadull (semanal × quinzenal)",
    "assignee": "Léo / Fadul",
    "deadline": "A definir",
    "priority": "Alta",
    "status": "Em Andamento",
-   "context": "Fadul aceitou a mentoria em 10/11. O escopo sai da leitura dele sobre o desenvolvimento da Malu, não de um pacote fechado. Primeiro passo: encontro para montar a agenda e definir repertório.",
-   "notes": "25/11: as propostas (Fadul e Marquinhos) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadul, em discussão."
+   "context": "Fadull aceitou a mentoria em 10/11. O escopo sai da leitura dele sobre o desenvolvimento da Malu, não de um pacote fechado. Primeiro passo: encontro para montar a agenda e definir repertório.",
+   "notes": "25/11: as propostas (Fadull e Marquinhoss) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadull, em discussão."
   },
   {
    "id": "SON-06",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Agendar as 2 imersões no estúdio do Beto Eliezé e fechar o repertório Beatles",
    "assignee": "Fadul / Léo",
    "deadline": "25/11/2026",
    "priority": "Alta",
    "status": "Concluído",
-   "context": "Fadul se ofereceu para falar com o Beto e viabilizar as imersões. Ele tem bateria eletrônica em casa para os primeiros encontros.",
+   "context": "Fadull se ofereceu para falar com o Beto e viabilizar as imersões. Ele tem bateria eletrônica em casa para os primeiros encontros.",
    "notes": "25/11: definido — a gravação no estúdio do Beto Eliezé fica para os momentos FINAIS do projeto, provavelmente acessada no 3º/4º mês. Sai da pauta ativa e volta perto do encerramento."
   },
   {
    "id": "SON-07",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Decidir a bateria da Malu: patrocínio/doação × compra dentro do aporte de R$ 9 mil",
    "assignee": "Léo / Messias",
    "deadline": "18/11/2026",
    "priority": "Crítica",
    "status": "Em Andamento",
-   "context": "O apoio por criança é de R$ 9.000 (R$ 1.500 × 6 meses). A bateria orçada em ~R$ 9.000 consome 100% do aporte dela se não houver doação ou marca parceira — e a série fica sem verba para o resto da jornada. Em 11/11 o professor Marquinhos contestou o dimensionamento da Fischer e estima valor bem menor.",
+   "context": "O apoio por criança é de R$ 9.000 (R$ 1.500 × 6 meses). A bateria orçada em ~R$ 9.000 consome 100% do aporte dela se não houver doação ou marca parceira — e a série fica sem verba para o resto da jornada. Em 11/11 o professor Marquinhoss contestou o dimensionamento da Fischer e estima valor bem menor.",
    "notes": "25/11: duas frentes aguardando resposta — Odery (Cate) e Pinguim (Vanessa). A doação segue como caminho principal."
   },
   {
    "id": "SON-08",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Receber e validar a proposta de aulas do Marquinhos em 2 cenários",
+   "title": "Receber e validar a proposta de aulas do Marquinhoss em 2 cenários",
    "assignee": "Marquinhos / Messias",
    "deadline": "16/11/2026",
    "priority": "Alta",
    "status": "Em Andamento",
-   "context": "Marquinhos Sabino se comprometeu a enviar a proposta das aulas dele em dois cenários até sexta 13/11 ou segunda 16/11. É a base para fechar o formato de aulas da Malu e comparar com a hipótese de um segundo professor.",
-   "notes": "25/11: a proposta do Fadul CHEGOU e está detalhada: projeto de 6 meses com repertório Beatles (mês 1-2 base e independência; 3-4 identidade e linguagem; 5-6 textura e desafio técnico, culminando no solo de The End). Inclui partituras, transcrições e play-alongs. Mensalidade fixa R$ 300,00 (vencimento dia 5), o que dá R$ 75 por aula. IMPORTANTE: o Fadul NÃO tem espaço nem bateria — o espaço custa R$ 80/hora em estúdio."
+   "context": "Marquinhoss Sabino se comprometeu a enviar a proposta das aulas dele em dois cenários até sexta 13/11 ou segunda 16/11. É a base para fechar o formato de aulas da Malu e comparar com a hipótese de um segundo professor.",
+   "notes": "25/11: a proposta do Fadull CHEGOU e está detalhada: projeto de 6 meses com repertório Beatles (mês 1-2 base e independência; 3-4 identidade e linguagem; 5-6 textura e desafio técnico, culminando no solo de The End). Inclui partituras, transcrições e play-alongs. Mensalidade fixa R$ 300,00 (vencimento dia 5), o que dá R$ 75 por aula. IMPORTANTE: o Fadull NÃO tem espaço nem bateria — o espaço custa R$ 80/hora em estúdio."
   },
   {
    "id": "SON-09",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Revisar o orçamento da bateria com a indicação de kit do Marquinhos",
+   "title": "Revisar o orçamento da bateria com a indicação de kit do Marquinhoss",
    "assignee": "Messias / Léo",
    "deadline": "16/11/2026",
    "priority": "Alta",
    "status": "Em Andamento",
    "context": "O professor avalia que o dimensionamento da Fischer está muito elevado e que não é preciso R$ 15 mil: dá para reduzir bastante com um kit simples. Refazer o orçamento com a indicação dele antes de decidir entre compra e patrocínio.",
-   "notes": "25/11: com a proposta do Fadul em mãos, o custo real passa a ser R$ 300/mês de aula + R$ 80/h de espaço. Entra na decisão da bateria (SON-07)."
+   "notes": "25/11: com a proposta do Fadull em mãos, o custo real passa a ser R$ 300/mês de aula + R$ 80/h de espaço. Entra na decisão da bateria (SON-07)."
   },
   {
    "id": "SON-10",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Contatar a Cate (marketing/patrocínio da Odery) — via Alexandre Cunha",
    "assignee": "Messias / Léo",
    "deadline": "14/11/2026",
    "priority": "Alta",
    "status": "Em Andamento",
-   "context": "Marquinhos acionou o Alexandre Cunha na Odery, mas Cunha não atua na loja nem na fábrica e o irmão dele (que cuida de loja e fábrica) não trata de marketing/patrocínio. O contato correto é a Cate, do marketing/patrocínio, passado pelo próprio Cunha.",
+   "context": "Marquinhoss acionou o Alexandre Cunha na Odery, mas Cunha não atua na loja nem na fábrica e o irmão dele (que cuida de loja e fábrica) não trata de marketing/patrocínio. O contato correto é a Cate, do marketing/patrocínio, passado pelo próprio Cunha.",
    "notes": "25/11: a Cate (Odery) respondeu — a mensagem dela tinha ficado para trás e ela pediu desculpa; disse que vai olhar o material. Ainda sem resposta sobre a doação."
   },
   {
    "id": "SON-11",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Acionar o Luizinho (loja de instrumentos de Franca) como interessado em potencial",
    "assignee": "Messias",
    "deadline": "A definir",
    "priority": "Média",
    "status": "Em Andamento",
-   "context": "O Marquinhos indicou o Luizinho, lojista de instrumentos musicais de Franca, como eventual interessado em apoiar a bateria da Malu.",
+   "context": "O Marquinhoss indicou o Luizinho, lojista de instrumentos musicais de Franca, como eventual interessado em apoiar a bateria da Malu.",
    "notes": "25/11: Messias vai pessoalmente à loja do Luizinho (ele fica lá direto) para tratar da parceria."
   },
   {
    "id": "SON-12",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
    "title": "Receber do EDC a data de entrega do 1º episódio (exibição à equipe)",
    "assignee": "Felipe / EDC",
@@ -1017,7 +1017,7 @@
   {
    "id": "MAX-08",
    "topicNumber": 25,
-   "topicTitle": "Lançamento MaxPro — Campanha e Reunião Comercial (06/11)",
+   "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
    "area": "MaxPro",
    "title": "Criar kit de divulgação de proteína para influenciadores (kit nutrição diária)",
    "assignee": "Ventura / Messias",
@@ -1030,7 +1030,7 @@
   {
    "id": "SON-13",
    "topicNumber": 2,
-   "topicTitle": "Projeto Sonhos — Sítio Santa Terra (João)",
+   "topicTitle": "Sonhos — Sítio Santa Terra: roteiro dos 3 atos",
    "area": "Sonhos",
    "title": "Realizar o evento no Sítio Santa Terra em 20/11 (passeio, trio e DJ)",
    "assignee": "Messias / Tchuco",
@@ -1043,7 +1043,7 @@
   {
    "id": "GER-11",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Influência",
    "title": "Revisar cláusula de exclusividade não negociada no contrato da Mel",
    "assignee": "Paulo",
@@ -1056,7 +1056,7 @@
   {
    "id": "SPR-02",
    "topicNumber": 26,
-   "topicTitle": "SPRIM — Semana de 10/11 (cenografia, slides e vídeo Heleni)",
+   "topicTitle": "SPRIM — pós-evento e devolutiva",
    "area": "SPRIM",
    "title": "Revisar a tabela nutricional das embalagens (percentual × gramas por porção)",
    "assignee": "Ventura / Messias",
@@ -1082,7 +1082,7 @@
   {
    "id": "SON-14",
    "topicNumber": 18,
-   "topicTitle": "Itens Carregados da Pauta Anterior",
+   "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
    "area": "Sonhos",
    "title": "Sonhos — alterações finais do 1º episódio para validação das famílias e da diretoria",
    "assignee": "Felipe / EDC",
@@ -1095,7 +1095,7 @@
   {
    "id": "GER-12",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Criar no painel uma área de LEMBRETES sem prazo (itens sempre no radar)",
    "assignee": "Lola",
@@ -1108,7 +1108,7 @@
   {
    "id": "GER-13",
    "topicNumber": 28,
-   "topicTitle": "Gestão interna — Rotina e Planejamento 2027",
+   "topicTitle": "Painel — melhorias e rotina",
    "area": "Planejamento",
    "title": "Colocar todo o MaxPro de lançamento no bloco de janeiro e lembrar em dezembro",
    "assignee": "Léo / Ventura",
@@ -1121,7 +1121,7 @@
   {
    "id": "SPR-03",
    "topicNumber": 26,
-   "topicTitle": "SPRIM — Semana de 10/11 (cenografia, slides e vídeo Heleni)",
+   "topicTitle": "SPRIM — pós-evento e devolutiva",
    "area": "SPRIM",
    "title": "Receber e avaliar a devolutiva de resultados finais da SPRIM",
    "assignee": "Léo / Ventura",
@@ -1134,7 +1134,7 @@
   {
    "id": "ACT-28",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
    "title": "Fechar o orçamento do projeto do sistema (estimativa R$ 380–390 por usuário/mês)",
    "assignee": "Léo / Bergson",
@@ -1147,20 +1147,20 @@
   {
    "id": "ACT-29",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
-   "title": "Apresentar o planejamento à Tetrapak na sexta 14h",
+   "title": "Apresentar o planejamento à Tetra Pak na sexta 14h",
    "assignee": "Léo / Tchuco",
    "deadline": "27/11/2026",
    "priority": "Alta",
    "status": "Pendente",
-   "context": "Reunião fechada: sexta-feira 27/11 às 14h, apresentação do planejamento à Tetrapak. O material já foi apresentado internamente ao Léo. O Tchuco foi além do combinado no briefing e vai fazer leitura mais rápida para caber no tempo.",
+   "context": "Reunião fechada: sexta-feira 27/11 às 14h, apresentação do planejamento à Tetra Pak. O material já foi apresentado internamente ao Léo. O Tchuco foi além do combinado no briefing e vai fazer leitura mais rápida para caber no tempo.",
    "notes": "Aberto em 25/11/2026."
   },
   {
    "id": "ACT-30",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
    "title": "Devolver o contrato do mascote ao jurídico com os 2 apontamentos do Otávio",
    "assignee": "Léo",
@@ -1173,7 +1173,7 @@
   {
    "id": "SON-15",
    "topicNumber": 2,
-   "topicTitle": "Projeto Sonhos — Sítio Santa Terra (João)",
+   "topicTitle": "Sonhos — Sítio Santa Terra: roteiro dos 3 atos",
    "area": "Sonhos",
    "title": "Construir o roteiro do 3 atos a partir do briefing que a família vai enviar",
    "assignee": "Tchuco / Messias",
@@ -1186,20 +1186,20 @@
   {
    "id": "SON-16",
    "topicNumber": 4,
-   "topicTitle": "Projeto Sonhos — Maria Luísa (Malu)",
+   "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
    "area": "Sonhos",
-   "title": "Fechar o formato das aulas da Malu: Marquinhos como base + encontros com o Fadul",
+   "title": "Fechar o formato das aulas da Malu: Marquinhoss como base + encontros com o Fadull",
    "assignee": "Léo / Messias",
    "deadline": "05/12/2026",
    "priority": "Alta",
    "status": "Pendente",
-   "context": "A proposta do Fadul chegou (R$ 300/mês, R$ 75/aula) mas ele NÃO tem espaço nem bateria — o estúdio custa R$ 80/hora. Discussão na conversa: manter as aulas com o Marquinhos como base e fazer encontros pontuais com o Fadul, porque a ideia do Fadul é mais ampla e foge do foco agora. O papel dele precisa ser mais objetivo.",
+   "context": "A proposta do Fadull chegou (R$ 300/mês, R$ 75/aula) mas ele NÃO tem espaço nem bateria — o estúdio custa R$ 80/hora. Discussão na conversa: manter as aulas com o Marquinhoss como base e fazer encontros pontuais com o Fadull, porque a ideia do Fadull é mais ampla e foge do foco agora. O papel dele precisa ser mais objetivo.",
    "notes": "Aberto em 25/11/2026."
   },
   {
    "id": "CRM-08",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
    "title": "Trazer o Guilherme e a Flávia para a discussão do CRM antes de decidir construir ou comprar",
    "assignee": "Léo / Messias",
@@ -1212,7 +1212,7 @@
   {
    "id": "CRM-09",
    "topicNumber": 17,
-   "topicTitle": "Itens em Stand-by e Planejamento Estratégico Jussara 2027",
+   "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
    "area": "Planejamento",
    "title": "Definir o modelo do CRM: plataforma pronta personalizada × desenvolvimento próprio",
    "assignee": "Léo / Bergson",
@@ -1225,7 +1225,7 @@
   {
    "id": "ACT-31",
    "topicNumber": 3,
-   "topicTitle": "Projeto Sonhos — Luana (Torneio RJ e Viagem Internacional)",
+   "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
    "area": "Sonhos",
    "title": "Definir o formato de captação da viagem da Luana aos EUA",
    "assignee": "Léo / Felipe (EDC)",
