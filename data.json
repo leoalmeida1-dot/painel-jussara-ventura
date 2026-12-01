@@ -37,7 +37,7 @@
    "priority": "Alta",
    "status": "Concluído",
    "context": "Felipe (EDC) fechou contratação de cinegrafista tenista local no RJ. Bia (EDC) orientando captações autônomas com smartphone.",
-   "notes": "Concluído em 30/10/2026."
+   "notes": "Torneio do RJ encerrado (01/12). Cinegrafista e suporte audiovisual contratados e concluídos em 30/10/2026."
   },
   {
    "id": "ACT-04",
@@ -1231,15 +1231,28 @@
    "assignee": "Léo / Felipe (EDC)",
    "deadline": "05/12/2026",
    "priority": "Alta",
-   "status": "Pendente",
+   "status": "Em Andamento",
    "context": "A Luana já foi ao Rio, produziu o material e voltou. Agora falta definir o formato da captação da viagem aos EUA. Discussão de 25/11: 4 diárias a US$ 100, cerca de US$ 650 no total — a avaliação é fechar umas 2 diárias e usar o que ela mesma produzir. O que importa é retratar o momento, não o resultado do torneio.",
-   "notes": "Aberto em 25/11/2026."
+   "notes": "01/12: a Luana já está nos EUA — cada dia sem formato definido é material que não volta. Aberto em 25/11/2026."
+  },
+  {
+   "id": "SON-17",
+   "topicNumber": 3,
+   "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
+   "area": "Sonhos",
+   "title": "Conferir o conteúdo captado no torneio do RJ",
+   "assignee": "A definir",
+   "deadline": "A definir",
+   "priority": "Média",
+   "status": "Pendente",
+   "context": "Etapa do Rio encerrada. Ver como ficou o material captado antes de fechar esta frente e partir para a captação dos EUA.",
+   "notes": "Aberto em 01/12/2026 a pedido do Leo."
   }
  ],
  "ata": {
   "1": "Reunião geral passou para sexta 15h. Pauta de conteúdo com a Culturall vai para terça 14h. Mensal de Performance na 1ª quinta do mês. Visita das nutricionistas confirmada em 24/11. <b>Correção:</b> as férias do Messias são de <b>03 a 10/12</b>.",
   "2": "Conceito aprovado: teatro interativo em <b>3 atos</b>, cenário que nasce de uma mala antiga e trilha ao vivo pela família. Referências: Capitão Fantástico, Wonka e a vitrine da Granado. Peça de 30 a 40 minutos, com o João como protagonista.",
-  "3": "Luana já está no Rio produzindo material. Visto e passaporte prontos, aéreo e hospedagem garantidos. Faltam <b>R$ 8,0 a 8,5 mil</b> para os 3 campeonatos e permanência. Viagem aos EUA em 15/11.",
+  "3": "<b>01/12/2026:</b> a Luana encerrou o torneio do Rio e <b>já está nos Estados Unidos</b> — a viagem era 26/11, não 15/11 como estava registrado. Etapa do Rio concluída; falta conferir o conteúdo captado. Visto e passaporte prontos; aéreo e hospedagem garantidos. O aporte suplementar de <b>R$ 8,0 a 8,5 mil</b> foi aprovado na Diretoria.",
   "4": "Bateria postergada para a etapa final. Prioridade são as aulas e o aperfeiçoamento musical. Fischer passou contatos quentes: Pinguim, Odery e mais uma marca. Em 03/11 entrou a definição do local do desafio musical. Reunião de 10/11/2026 com o Fadul: ele aceitou ser mentor da Malu; quem dá aula segue sendo o Marquinhos. Fio condutor Beatles, resolução num show gravado no estúdio do Beto Eliezé, com 2 imersões. Em 11/11/2026 o Messias reuniu com o Marquinhos Sabino, professor da Malu no Guri: ele aprovou o caminho, disse que a bateria pode ser um kit simples, vai indicar o modelo de melhor custo-benefício, considera o orçamento da Fischer (R$ 15 mil) muito acima do necessário e vai enviar proposta de aulas em 2 cenários até 16/11. Apontou também que o formato do Guri (1h/semana em grupo) limita o resultado: ela precisa de mais aulas e de ter a bateria para praticar. Contatos comerciais: Odery (tem relação com um dos proprietários e fará a introdução) e Luizinho, loja de instrumentos de Franca. Não vê oposição a um segundo professor. O Projeto Guri foi descartado institucionalmente (interlocução travada na mantenedora Santa Marcelina, em São Paulo). Em 11/11/2026, em segundo áudio, o próprio Marquinhos informou que acionou o Alexandre Cunha na Odery; Cunha não atua na loja/fábrica e o irmão dele, que cuida das duas, não trata de marketing nem patrocínio — o contato correto é a Cate, do marketing da Odery, a quem o time deve se apresentar citando Cunha como origem. Semanal de 11/11: decisão de seguir com OS DOIS professores — Fadul no conteúdo criativo e na banda final, Marquinhos na didática; Beto Eliezé já aceitou locar o estúdio e tocar com eles no final. Pinguim/Toneli estimou a bateria em ~R$ 20 mil (acima do previsto) e vai mandar proposta mesmo assim; Odery segue via Cate; Luizinho também na mesa. Nada decidido sobre a bateria. Em 25/11: as imersões no estúdio do Beto Eliezé foram transferidas para o FINAL do projeto, quando forem feitas as gravações. As propostas de Fadul e Marquinhos chegaram e entram em reunião de avaliação. A doação da bateria segue ativa: Odery (Cate) deu resposta vaga e pediu reenvio; Luizinho será visitado na loja; Pinguim já apresentou.",
   "5": "Mochila com carta primeiro, equipamentos depois. Matrícula no curso de YouTuber do Mundo Lúdico com o Fabrício. Visita ao SESI na fase 2, sem investimento financeiro.",
   "6": "Bruno (EDC) respondeu aos apontamentos do jurídico da Jussara. Próxima etapa é o protocolo dos pedidos de autorização judicial dos menores.",
@@ -1270,5 +1283,5 @@
   "31": "Reunião Leo + Messias de 06/11 sobre o dashboard. Alterações pedidas: (1) notificar o time quando alguém alterar um card — alerta no card e depois por e-mail; (2) acompanhamento do planejamento dentro da ferramenta, com alertas 2-3 meses antes da execução; (3) renomear a frente SPRIM para «Proteína do Leite»; (4) consolidar o tópico Planejamento (esqueletos duplicados viram um; itens fora de escopo saem; nota de dezembro sai da lista do time); (5) tutorial do painel na reunião de abertura da semana que vem; (6) áudio nas reuniões: máx. 15 min (20MB) ou subir a transcrição. <b>Decisão do Leo (17h49):</b> aprovadas 1, 2, 4 e 5. A 3 (renomear SPRIM) NÃO será feita.",
   "32": "Itens operacionais do Leo que não pertencem ao planejamento do time: filtrar prioridades da pauta, verificar agenda do Guilherme e emitir nota de dezembro da Ventura. Movidos em 06/11 a pedido do Messias para deixar o tópico Planejamento só com o que é de fato planejamento."
  },
- "atualizado": "25/11/2026"
+ "atualizado": "01/12/2026"
 }
