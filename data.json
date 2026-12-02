@@ -126,9 +126,9 @@
       "assignee": "Messias",
       "deadline": "27/11/2026",
       "priority": "Baixa",
-      "status": "Em Andamento",
+      "status": "Concluído",
       "context": "Diálogo institucional com professores e direção do SESI para estruturar apoio à infraestrutura pedagógica (fase 2).",
-      "notes": "25/11: visita CONFIRMADA para sexta-feira 27/11, no período da tarde. O Francisco e os outros alunos e o professor do grupo dele passam a tarde no laboratório de robótica do SESI, numa imersão desenhada com os alunos do SESI e troca de professores. A visita do grupo de pesquisa das escolas Scarabucci é a mesma ação."
+      "notes": "25/11: visita CONFIRMADA para sexta-feira 27/11, no período da tarde. O Francisco e os outros alunos e o professor do grupo dele passam a tarde no laboratório de robótica do SESI, numa imersão desenhada com os alunos do SESI e troca de professores. A visita do grupo de pesquisa das escolas Scarabucci é a mesma ação. · Visita ao SESI realizada na sexta 27/11 — \"foi super legal\"; o professor ficou impactado com a estrutura. Atualizado na reunião de 01/12 (Leo, Messias e Tchuco)."
     },
     {
       "id": "ACT-11",
@@ -137,11 +137,11 @@
       "area": "Sonhos",
       "title": "Jurídico da Jussara protocolar os pedidos judiciais de autorização",
       "assignee": "Jurídico",
-      "deadline": "05/11/2026",
+      "deadline": "11/12/2026",
       "priority": "Alta",
       "status": "Em Andamento",
       "context": "Bruno (EDC) respondeu aos apontamentos do departamento jurídico da Jussara para instrução dos alvarás dos menores.",
-      "notes": "11/11: Bruno (EDC) simplificou o roteiro — um modelo genérico mostrando o caminho, em vez de roteiro por criança, porque a validação do psicanalista ficava inviável do jeito anterior. Contrato sendo ajustado nesses termos; aguardando retorno do advogado. Prazo: até a semana que vem."
+      "notes": "11/11: Bruno (EDC) simplificou o roteiro — um modelo genérico mostrando o caminho, em vez de roteiro por criança, porque a validação do psicanalista ficava inviável do jeito anterior. Contrato sendo ajustado nesses termos; aguardando retorno do advogado. Prazo: até a semana que vem. · 01/12: travado — falta a minuta do contrato da EDC para mandar ao advogado em conjunto com os roteiros. Retomar na volta do Messias (11/12)."
     },
     {
       "id": "ACT-12",
@@ -360,9 +360,9 @@
       "assignee": "Tchuco / Ventura",
       "deadline": "12/11/2026",
       "priority": "Alta",
-      "status": "Em Andamento",
+      "status": "Concluído",
       "context": "Modelagem 3D aprovada pela equipe; faltam as lâminas executivas para validação diretiva.",
-      "notes": "25/11: saiu do jurídico da Jussara e voltou para o jurídico com apontamentos do Otávio (ele assusta com o contrato — tem receio de multa por cancelamento e quer a titularidade da autoria). São 2 cláusulas. Sugestão: Felipe conversar com ele para amenizar. Combinado: ele NÃO publica, mas PODE mostrar em reunião. Leo vai devolver ao jurídico."
+      "notes": "25/11: saiu do jurídico da Jussara e voltou para o jurídico com apontamentos do Otávio (ele assusta com o contrato — tem receio de multa por cancelamento e quer a titularidade da autoria). São 2 cláusulas. Sugestão: Felipe conversar com ele para amenizar. Combinado: ele NÃO publica, mas PODE mostrar em reunião. Leo vai devolver ao jurídico. · Mascote 3D entregue: \"ele já trabalhou, já entregou\" (Tchuco, 01/12). Atualizado na reunião de 01/12 (Leo, Messias e Tchuco)."
     },
     {
       "id": "CAD-02",
@@ -516,9 +516,9 @@
       "assignee": "Léo",
       "deadline": "12/11/2026",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Concluído",
       "context": "Pegar dados de perfis de influenciadores para analisar números e agilizar o contato.",
-      "notes": "Levantar números dos 6 perfis pré-selecionados e enviar propostas."
+      "notes": "Levantar números dos 6 perfis pré-selecionados e enviar propostas. · Perfis e números apresentados na reunião de 01/12 (5 perfis acima de 30 mil; destaque para o de 3.500 seguidores de Ribeirão). Atualizado na reunião de 01/12 (Leo, Messias e Tchuco)."
     },
     {
       "id": "NOVO-05",
@@ -921,7 +921,7 @@
       "priority": "Alta",
       "status": "Em Andamento",
       "context": "Fadull aceitou a mentoria em 10/11. O escopo sai da leitura dele sobre o desenvolvimento da Malu, não de um pacote fechado. Primeiro passo: encontro para montar a agenda e definir repertório.",
-      "notes": "25/11: as propostas (Fadull e Marquinhoss) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadull, em discussão."
+      "notes": "25/11: as propostas (Fadull e Marquinhoss) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadull, em discussão. · 01/12: formato e frequência da mentoria NÃO foram fechados; não há valor do Fadul registrado no painel."
     },
     {
       "id": "SON-06",
@@ -947,7 +947,7 @@
       "priority": "Crítica",
       "status": "Em Andamento",
       "context": "O apoio por criança é de R$ 9.000 (R$ 1.500 × 6 meses). A bateria orçada em ~R$ 9.000 consome 100% do aporte dela se não houver doação ou marca parceira — e a série fica sem verba para o resto da jornada. Em 11/11 o professor Marquinhoss contestou o dimensionamento da Fischer e estima valor bem menor.",
-      "notes": "25/11: duas frentes aguardando resposta — Odery (Cate) e Pinguim (Vanessa). A doação segue como caminho principal."
+      "notes": "25/11: duas frentes aguardando resposta — Odery (Cate) e Pinguim (Vanessa). A doação segue como caminho principal. · 01/12: bateria postergada para a etapa final do projeto — nada decidido entre patrocínio e compra."
     },
     {
       "id": "SON-08",
@@ -973,7 +973,7 @@
       "priority": "Alta",
       "status": "Em Andamento",
       "context": "O professor avalia que o dimensionamento da Fischer está muito elevado e que não é preciso R$ 15 mil: dá para reduzir bastante com um kit simples. Refazer o orçamento com a indicação dele antes de decidir entre compra e patrocínio.",
-      "notes": "25/11: com a proposta do Fadull em mãos, o custo real passa a ser R$ 300/mês de aula + R$ 80/h de espaço. Entra na decisão da bateria (SON-07)."
+      "notes": "25/11: com a proposta do Fadull em mãos, o custo real passa a ser R$ 300/mês de aula + R$ 80/h de espaço. Entra na decisão da bateria (SON-07). · 01/12: orçamento da bateria vai junto com a etapa final; sem decisão nesta reunião."
     },
     {
       "id": "SON-10",
@@ -999,7 +999,7 @@
       "priority": "Média",
       "status": "Em Andamento",
       "context": "O Marquinhoss indicou o Luizinho, lojista de instrumentos musicais de Franca, como eventual interessado em apoiar a bateria da Malu.",
-      "notes": "25/11: Messias vai pessoalmente à loja do Luizinho (ele fica lá direto) para tratar da parceria."
+      "notes": "25/11: Messias vai pessoalmente à loja do Luizinho (ele fica lá direto) para tratar da parceria. · 01/12: Leo ainda não visitou a loja; vai pessoalmente e agenda na hora."
     },
     {
       "id": "SON-12",
@@ -1162,13 +1162,13 @@
       "topicNumber": 17,
       "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
       "area": "Planejamento",
-      "title": "Devolver o contrato do mascote ao jurídico com os 2 apontamentos do Otávio",
-      "assignee": "Léo",
-      "deadline": "28/11/2026",
+      "title": "Repassar o contrato do mascote ao Otávio e fechar as 2 cláusulas (multa e autoria)",
+      "assignee": "Tchuco / Felipe",
+      "deadline": "05/12/2026",
       "priority": "Alta",
       "status": "Pendente",
-      "context": "O Otávio apontou 2 cláusulas: multa por cancelamento e titularidade da autoria. A sugestão é o Felipe conversar com ele para amenizar. Combinado com ele: não publica, mas pode mostrar em reunião. Leo devolve ao jurídico.",
-      "notes": "Aberto em 25/11/2026."
+      "context": "O contrato voltou do jurídico da Jussara. Faltam as 2 cláusulas apontadas pelo Otávio: multa por cancelamento e titularidade da autoria. Felipe conversa com ele para amenizar; combinado que ele NÃO publica, mas PODE mostrar em reunião.",
+      "notes": "Aberto em 25/11/2026. · 01/12: o jurídico já devolveu o contrato — a devolução está feita; o que resta é o repasse ao Otávio (Tchuco)."
     },
     {
       "id": "SON-15",
@@ -1194,7 +1194,7 @@
       "priority": "Alta",
       "status": "Pendente",
       "context": "A proposta do Fadull chegou (R$ 300/mês, R$ 75/aula) mas ele NÃO tem espaço nem bateria — o estúdio custa R$ 80/hora. Discussão na conversa: manter as aulas com o Marquinhoss como base e fazer encontros pontuais com o Fadull, porque a ideia do Fadull é mais ampla e foge do foco agora. O papel dele precisa ser mais objetivo.",
-      "notes": "Aberto em 25/11/2026."
+      "notes": "Aberto em 25/11/2026. · 01/12: definido apenas que serão dois professores (base + pontual); Marquinhos está de luto, aguardar o momento."
     },
     {
       "id": "CRM-08",
@@ -1247,6 +1247,123 @@
       "status": "Pendente",
       "context": "Etapa do Rio encerrada. Ver como ficou o material captado antes de fechar esta frente e partir para a captação dos EUA.",
       "notes": "Aberto em 01/12/2026 a pedido do Leo."
+    },
+    {
+      "id": "ACT-32",
+      "topicNumber": 1,
+      "topicTitle": "Agenda de Reuniões e Cronograma",
+      "area": "Institucional",
+      "title": "Reagendar a semanal Ventura + a mensal de performance para sexta 11/12, 14h às 17h",
+      "assignee": "Léo / Messias",
+      "deadline": "11/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Reunião juntada no retorno do Messias: semanal Ventura + mensal de performance, das 14h às 17h. A mensal com a Culturall havia sido remarcada para 11/12.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-33",
+      "topicNumber": 2,
+      "topicTitle": "Sonhos — Sítio Santa Terra: roteiro dos 3 atos",
+      "area": "Sonhos",
+      "title": "Agendar reunião com a família do Sítio Santa Terra (3 atos + equipe de comunicação)",
+      "assignee": "Tchuco / Messias",
+      "deadline": "11/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Família aprovou os 3 atos e trouxe referências. A reunião define a temática principal antes de fechar o roteiro definitivo. Chamar a família + equipe de comunicação. Decisão do agendamento fica na reunião de 11/12.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-34",
+      "topicNumber": 17,
+      "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
+      "area": "Planejamento",
+      "title": "Reunião com Otávio (ex-Ploomes): quinta 14h, com prévia de 20 min só com o Laércio",
+      "assignee": "Léo",
+      "deadline": "11/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Otávio demonstrou muito interesse ao saber que é a Jussara e falou em fechar na semana do dia 14. Formato novo: projeto executivo de vendas + plataforma de captação de dados (WhatsApp, vídeo chamada, ligação) com diagnóstico sobre o playbook. Ele quer conhecer o Laércio — criar grupo dos três e alinhar agenda. Combinar 15–20 min antes com o Laércio para apresentar a condição.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-35",
+      "topicNumber": 17,
+      "topicTitle": "Estratégico — mascote, Tetra Pak, CRM e orçamento do sistema",
+      "area": "Planejamento",
+      "title": "Pagar 50% de adiantamento ao mascote antes da emissão da nota",
+      "assignee": "Tchuco / Bruno",
+      "deadline": "05/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Tchuco vai passar para o Otávio: adiantamento de 50% do valor porque ele já trabalhou e entregou. Tratar como título de adiantamento, antes da nota. ATENÇÃO: valor do contrato não está registrado no painel. Lição: o contrato tem que vir antes da execução.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-36",
+      "topicNumber": 16,
+      "topicTitle": "Endomarketing e Plano de Ação de RH",
+      "area": "RH",
+      "title": "Montar campanha de comunicação dos novos benefícios do RH (telemedicina, psicólogo, bem-estar)",
+      "assignee": "Léo / Ventura",
+      "deadline": "A definir",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "RH fechou convênio com o SESI: telemedicina, psicólogo e bem-estar (exercício + nutricionista), tudo online. Comunicação é da Ventura, mas o projeto é do RH — cuidado com a divisão de responsabilidade (não repetir o caso do CRM). Reunião com a Érica sobre isso; depende do briefing do RH.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-37",
+      "topicNumber": 5,
+      "topicTitle": "Sonhos — Francisco: robótica e Uberlândia",
+      "area": "Sonhos",
+      "title": "Acompanhar o caso do Francisco: contato com Wilker (pai) e definição do follow-up",
+      "assignee": "Joelma",
+      "deadline": "05/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Francisco teve uma convulsão durante a visita ao SESI (27/11). Pai (Wilker), enfermeiro, socorreu e levou; fez tomografia e não se encontrou causa. Wilker não responde às mensagens desde domingo (29/11). Caso sensível de saúde — acompanhamento pela Joelma.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-38",
+      "topicNumber": 4,
+      "topicTitle": "Sonhos — Malu: aulas, bateria e show final",
+      "area": "Sonhos",
+      "title": "Propor à Malu os 2 espetáculos do SESI (balé do Kangoma + infantil) em dezembro",
+      "assignee": "Léo / Messias",
+      "deadline": "13/12/2026",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "Dois espetáculos oferecidos pelo SESI: balé do Kangoma (liga ao instrumento dela) e infantil. Objetivo é ela conhecer os bastidores e conversar com os artistas. Família está avaliando.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-39",
+      "topicNumber": 3,
+      "topicTitle": "Sonhos — Luana: torneio RJ e captação EUA",
+      "area": "Sonhos",
+      "title": "Agendar a interação da Luana com o Franca Basquete no retorno dos EUA (com Elinho)",
+      "assignee": "Léo / Felipe (EDC)",
+      "deadline": "13/12/2026",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "SESI pediu que a experiência fosse mais ampla: interação da Luana com o time de basquete, principalmente o Elinho. Só possível no retorno dela, por volta de 13/12.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+    },
+    {
+      "id": "ACT-40",
+      "topicNumber": 12,
+      "topicTitle": "Brindes Corporativos e Kit Trade (Mochilas de Fim de Ano)",
+      "area": "MaxPro",
+      "title": "Avaliar com o Tchuco o lote de 300 mochilas de fim de ano e definir próximos passos",
+      "assignee": "Léo / Tchuco",
+      "deadline": "05/12/2026",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "Lote de 300 mochilas para clientes e compradores do varejo como degustação de fim de ano. Leo e Tchuco avaliaram hoje a viabilidade e o custo antes de decidir.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
     }
   ],
   "ata": {
