@@ -168,7 +168,7 @@ Object.keys(MULTI_CFG).forEach(function(k){
  }
  painel.innerHTML=html;
  var lab=wrap.querySelector(".msLabel");
- if(!marcadas.length){lab.textContent=cfg.rot;lab.className="msLabel truncate text-slate-700"}
+ if(!marcadas.length){lab.textContent=(k==="status"?"Todos (inclui concluídos)":cfg.rot);lab.className="msLabel truncate text-slate-700"}
  else if(marcadas.length===1){lab.textContent=marcadas[0];lab.className="msLabel truncate text-sky-800 font-semibold"}
  else{lab.textContent=marcadas.length+" "+cfg.muitos;lab.className="msLabel truncate text-sky-800 font-semibold"}
  var btn=wrap.querySelector(".msBtn");
@@ -693,7 +693,7 @@ view=b.dataset.v;render()}});
 ["q","fPrazo"].forEach(function(id){var e=document.getElementById(id);e.addEventListener(id==="q"?"input":"change",render)});
 bindMulti();
 document.querySelectorAll(".faltaBtn").forEach(function(b){b.onclick=function(){faltaFiltro=(faltaFiltro===b.dataset.falta)?"todos":b.dataset.falta;render()}});
-var ka=document.getElementById("kAlerta");if(ka)ka.onclick=function(){faltaFiltro=(faltaFiltro==="qualquer")?"todos":"qualquer";if(faltaFiltro==="qualquer"){MULTI.area=[];MULTI.resp=[];MULTI.status=[];MULTI.prio=[];montaMulti();document.getElementById("fPrazo").value="ALL";document.getElementById("q").value=""}render()};
+var ka=document.getElementById("kAlerta");if(ka)ka.onclick=function(){faltaFiltro=(faltaFiltro==="qualquer")?"todos":"qualquer";if(faltaFiltro==="qualquer"){MULTI.area=[];MULTI.resp=[];MULTI.prio=[];montaMulti();document.getElementById("fPrazo").value="ALL";document.getElementById("q").value=""}render()};
 document.getElementById("btnResumo").onclick=function(){var l=filtrados();
 var out=["*RESUMO — JUSSARA & VENTURA* ("+new Date().toLocaleDateString("pt-BR")+")","Total filtrado: "+l.length,""];
 var nFalta=l.filter(function(t){return t.status!=="Concluído"&&precisaAtencao(t)}).length;
