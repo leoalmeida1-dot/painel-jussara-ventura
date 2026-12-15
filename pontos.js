@@ -43,11 +43,27 @@ function contaPontos() {
   return { tot: tot, abertos: ab, riscos: ri, feitos: fe };
 }
 
-function passaFiltroPonto(p) {
-  if (PONTO_FILTRO === "aberto") return p.s !== "feito";
-  if (PONTO_FILTRO === "feito") return p.s === "feito";
-  return true;
+/* O filtro global de status vale tambem aqui: quando "Concluido" nao esta
+   marcado, ponto resolvido nao aparece. MULTI.status vazio = todos os status. */
+function statusPts() {
+  return (typeof MULTI !== "undefined" && MULTI.status) ? MULTI.status : [];
 }
+function statusIncluiConcluido() {
+  var st = statusPts();
+  return st.length === 0 || st.indexOf("Conclu\u00eddo") >= 0;
+}
+function statusIncluiAberto() {
+  var st = statusPts();
+  return st.length === 0 || st.indexOf("Pendente") >= 0 || st.indexOf("Em Andamento") >= 0;
+}
+
+function passaFiltroPonto(p) {
+  /* Ponto resolvido so aparece quando "Concluido" esta marcado no filtro de status. */
+  if (p.s === "feito") return statusIncluiConcluido() && PONTO_FILTRO !== "aberto";
+  if (!statusIncluiAberto()) return false;
+  return PONTO_FILTRO !== "feito";
+}
+
 
 function blocoPonto(p) {
   var sit = PONTO_SIT[p.s] || PONTO_SIT.aberto;
@@ -67,13 +83,18 @@ function blocoPonto(p) {
 }
 
 function painelPontos(t) {
-  var pts = pontosDe(t.n).filter(passaFiltroPonto);
-  if (!pts.length) return "";
+  var todos = pontosDe(t.n);
+  var pts = todos.filter(passaFiltroPonto);
+  var ocultosPeloStatus = (PONTO_FILTRO === "todos" && !statusIncluiConcluido())
+    ? todos.filter(function (p) { return p.s === "feito"; }).length : 0;
+  if (!pts.length && !ocultosPeloStatus) return "";
   var feitos = pts.filter(function (p) { return p.s === "feito"; }).length;
   var abertos = pts.length - feitos;
   var resumo = [];
   if (abertos) resumo.push(abertos + " em aberto");
   if (feitos) resumo.push(feitos + " resolvido" + (feitos > 1 ? "s" : ""));
+  if (ocultosPeloStatus) resumo.push(ocultosPeloStatus + " resolvido" + (ocultosPeloStatus > 1 ? "s" : "") + " oculto" + (ocultosPeloStatus > 1 ? "s" : "") + " (status Concluído desmarcado)");
+  if (!pts.length) return '<div class="mt-3 border border-dashed border-slate-200 rounded-lg px-3 py-2 text-[11px] text-slate-400">' + resumo.join(" \u00b7 ") + '</div>';
   return '<div class="mt-3 border border-slate-200 rounded-lg overflow-hidden">' +
          '<div class="px-3 py-1.5 bg-slate-50 border-b border-slate-200 flex items-center justify-between gap-2">' +
          '<span class="text-[10px] font-bold uppercase tracking-wide text-slate-500">Pontos do assunto</span>' +
