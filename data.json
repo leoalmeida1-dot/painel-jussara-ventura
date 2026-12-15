@@ -137,11 +137,11 @@
       "area": "Sonhos",
       "title": "Jurídico da Jussara protocolar os pedidos judiciais de autorização",
       "assignee": "Jurídico",
-      "deadline": "11/12/2026",
+      "deadline": "19/12/2026",
       "priority": "Alta",
       "status": "Em Andamento",
       "context": "Bruno (EDC) respondeu aos apontamentos do departamento jurídico da Jussara para instrução dos alvarás dos menores.",
-      "notes": "11/11: Bruno (EDC) simplificou o roteiro — um modelo genérico mostrando o caminho, em vez de roteiro por criança, porque a validação do psicanalista ficava inviável do jeito anterior. Contrato sendo ajustado nesses termos; aguardando retorno do advogado. Prazo: até a semana que vem. · 01/12: travado — falta a minuta do contrato da EDC para mandar ao advogado em conjunto com os roteiros. Retomar na volta do Messias (11/12)."
+      "notes": "11/11: Bruno (EDC) simplificou o roteiro — um modelo genérico mostrando o caminho, em vez de roteiro por criança, porque a validação do psicanalista ficava inviável do jeito anterior. Contrato sendo ajustado nesses termos; aguardando retorno do advogado. Prazo: até a semana que vem. · 01/12: travado — falta a minuta do contrato da EDC para mandar ao advogado em conjunto com os roteiros. Retomar na volta do Messias (11/12). · 15/12: semanal de 11/12. Leo: \"o jurídico, ok, cobrar\" — seguir cobrando o protocolo."
     },
     {
       "id": "ACT-12",
@@ -204,9 +204,9 @@
       "assignee": "Ventura",
       "deadline": "15/01/2027",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Concluído",
       "context": "Enxoval no padrão YoPRO: imagem 1 fundo branco puro, 2 vídeo, 3 lifestyle, 4 benefícios nutricionais, com selos de packs de 12 e 24 unidades.",
-      "notes": "25/11: postergado. Janeiro/2027 — tudo do lançamento MaxPro foi postergado para janeiro."
+      "notes": "25/11: postergado. Janeiro/2027 — tudo do lançamento MaxPro foi postergado para janeiro. · 15/12: revisão do painel na semanal de 11/12. Conjunto de criativos do Mercado Livre entregue."
     },
     {
       "id": "ACT-17",
@@ -215,11 +215,11 @@
       "area": "MaxPro",
       "title": "Mapear formatos e agendar conversa preliminar com a Personil",
       "assignee": "Messias",
-      "deadline": "12/11/2026",
+      "deadline": "18/12/2026",
       "priority": "Média",
       "status": "Pendente",
       "context": "Micro-ativações com alto retorno de sell-out. Case Irmãos Patrocínio registrou +150% em vendas. Personil organiza circuito Track&Field.",
-      "notes": "11/11: conversa preliminar com a Personil foi retirada da pauta ativa — o assunto foi repassado e segue na agenda, sem ação desta semana."
+      "notes": "11/11: conversa preliminar com a Personil foi retirada da pauta ativa — o assunto foi repassado e segue na agenda, sem ação desta semana. · 15/12: semanal de 11/12. \"A gente vai falar semana que vem\" — empurrada para a semana de 18/12."
     },
     {
       "id": "ACT-18",
@@ -557,7 +557,7 @@
       "priority": "Alta",
       "status": "Pendente",
       "context": "Bia registrou em 29/09 que faltavam documentos do Wilker/Francisco para completar a pasta de termos de uso de imagem e voz — é o único dos quatro sem documentação completa. Sem isso o jurídico não fecha a cessão de direitos.",
-      "notes": "25/11: mudou de natureza — não é só cobrar documento. O Francisco vai de 3 a 5 de dezembro a Uberlândia para uma etapa do campeonato mundial (o pai leva). Ninguém do time vai; ELE E O PAI precisam registrar o momento e produzir material. O EDC acompanha a captação e a Joelma orienta a produção. A participação dele ainda não está 100% confirmada."
+      "notes": "25/11: mudou de natureza — não é só cobrar documento. O Francisco vai de 3 a 5 de dezembro a Uberlândia para uma etapa do campeonato mundial (o pai leva). Ninguém do time vai; ELE E O PAI precisam registrar o momento e produzir material. O EDC acompanha a captação e a Joelma orienta a produção. A participação dele ainda não está 100% confirmada. · 15/12: revisão do painel na semanal de 11/12. Conferido como já resolvido. · 15/12: semanal de 11/12. Na leitura do painel ficou como dúvida (\"esse aqui pode já foi?\") — Leo confirmar se está resolvido."
     },
     {
       "id": "SON-02",
@@ -622,7 +622,7 @@
       "priority": "Alta",
       "status": "Pendente",
       "context": "Escala fechada em 05/11: 20 kits para influenciadores do squad + 20 para pessoas reais que seguem o time (começando por Franca e Velocity Sorocaba). Objetivo: conteúdo espontâneo sem contrato formal.",
-      "notes": "25/11: postergado para janeiro — faz parte do pacote de lançamento. Janeiro/2027 — tudo do lançamento MaxPro foi postergado para janeiro."
+      "notes": "25/11: postergado para janeiro — faz parte do pacote de lançamento. Janeiro/2027 — tudo do lançamento MaxPro foi postergado para janeiro. · 15/12: semanal de 11/12. Janela de pré-lançamento do MaxPro fechada: 15 a 20/01. O influencer grava em 12/01, então precisa de uma caixa antes da produção."
     },
     {
       "id": "MAX-04",
@@ -657,7 +657,7 @@
       "area": "MaxPro",
       "title": "Fechar entrada do MaxPro no Mercado Livre (canais até 16/12, vendas em janeiro)",
       "assignee": "Léo / Ventura",
-      "deadline": "15/01/2027",
+      "deadline": "16/12/2026",
       "priority": "Alta",
       "status": "Em Andamento",
       "context": "Entrada como revenda no Mercado Livre (1P): obrigação de visibilidade na 1ª pesquisa (92% dos cliques em SP). Canais finalizados até 16/12; vendas fortes começam em janeiro. Entrega Brasil em 48h pelo centro de distribuição deles.",
@@ -919,9 +919,9 @@
       "assignee": "Léo / Fadul",
       "deadline": "A definir",
       "priority": "Alta",
-      "status": "Em Andamento",
+      "status": "Concluído",
       "context": "Fadul aceitou a mentoria em 10/11. O escopo sai da leitura dele sobre o desenvolvimento da Malu, não de um pacote fechado. Primeiro passo: encontro para montar a agenda e definir repertório.",
-      "notes": "25/11: as propostas (Fadul e Marcos Sabino) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadul, em discussão. · 01/12: formato e frequência da mentoria NÃO foram fechados; não há valor do Fadul registrado no painel."
+      "notes": "25/11: as propostas (Fadul e Marcos Sabino) chegaram e serão avaliadas em reunião. A mentoria segue sob o Fadul, em discussão. · 01/12: formato e frequência da mentoria NÃO foram fechados; não há valor do Fadul registrado no painel. · 15/12: revisão do painel na semanal de 11/12. Formato e frequência fechados."
     },
     {
       "id": "SON-06",
@@ -958,9 +958,9 @@
       "assignee": "Marcos Sabino / Messias",
       "deadline": "16/11/2026",
       "priority": "Alta",
-      "status": "Em Andamento",
+      "status": "Concluído",
       "context": "Marcos Sabino se comprometeu a enviar a proposta das aulas dele em dois cenários até sexta 13/11 ou segunda 16/11. É a base para fechar o formato de aulas da Malu e comparar com a hipótese de um segundo professor.",
-      "notes": "25/11: a proposta do Fadul CHEGOU e está detalhada: projeto de 6 meses com repertório Beatles (mês 1-2 base e independência; 3-4 identidade e linguagem; 5-6 textura e desafio técnico, culminando no solo de The End). Inclui partituras, transcrições e play-alongs. Mensalidade fixa R$ 300,00 (vencimento dia 5), o que dá R$ 75 por aula. IMPORTANTE: o Fadul NÃO tem espaço nem bateria — o espaço custa R$ 80/hora em estúdio."
+      "notes": "25/11: a proposta do Fadul CHEGOU e está detalhada: projeto de 6 meses com repertório Beatles (mês 1-2 base e independência; 3-4 identidade e linguagem; 5-6 textura e desafio técnico, culminando no solo de The End). Inclui partituras, transcrições e play-alongs. Mensalidade fixa R$ 300,00 (vencimento dia 5), o que dá R$ 75 por aula. IMPORTANTE: o Fadul NÃO tem espaço nem bateria — o espaço custa R$ 80/hora em estúdio. · 15/12: revisão do painel na semanal de 11/12. Proposta do Marcos Sabino validada (1 cenário, R$ 1.800)."
     },
     {
       "id": "SON-09",
@@ -997,9 +997,9 @@
       "assignee": "Messias",
       "deadline": "A definir",
       "priority": "Baixa",
-      "status": "Em Andamento",
+      "status": "Cancelado",
       "context": "O Marcos Sabino indicou o Luizinho, lojista de instrumentos musicais de Franca, como eventual interessado em apoiar a bateria da Malu.",
-      "notes": "25/11: Messias vai pessoalmente à loja do Luizinho (ele fica lá direto) para tratar da parceria. · 01/12: Leo ainda não visitou a loja; vai pessoalmente e agenda na hora. · 11/12: com a Odery fechada, virou plano B — prioridade rebaixada."
+      "notes": "25/11: Messias vai pessoalmente à loja do Luizinho (ele fica lá direto) para tratar da parceria. · 01/12: Leo ainda não visitou a loja; vai pessoalmente e agenda na hora. · 11/12: com a Odery fechada, virou plano B — prioridade rebaixada. · 15/12: revisão do painel na semanal de 11/12. Leo: \"podemos descartar a visita no Luizinho, então retirar esse assunto\"."
     },
     {
       "id": "SON-12",
@@ -1088,9 +1088,9 @@
       "assignee": "Felipe / EDC",
       "deadline": "09/12/2026",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Em Andamento",
       "context": "A versão final do 1º episódio ficou pronta em 24/11 e foi apresentada, mas ainda há alterações a fazer. Só depois desses ajustes o material vai para validação das famílias e da diretoria. Prazo: 2 semanas.",
-      "notes": "Aberto em 25/11/2026 (conversa Leo × Messias)."
+      "notes": "Aberto em 25/11/2026 (conversa Leo × Messias). · 15/12: revisão do painel na semanal de 11/12. Ainda em produção: surgiram novas alterações pedidas no fim do 1º episódio. Prazo original (09/12) estourou."
     },
     {
       "id": "GER-12",
@@ -1177,11 +1177,11 @@
       "area": "Sonhos",
       "title": "Construir o roteiro do 3 atos a partir do briefing que a família vai enviar",
       "assignee": "Tchuco / Messias",
-      "deadline": "09/12/2026",
+      "deadline": "17/12/2026",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Em Andamento",
       "context": "O formato dos 3 atos foi validado: eles gostaram e entenderam que era só um formato — não o conteúdo. Agora a família está preparando um briefing dizendo o que quer falar e qual é a mensagem; a partir dele o time constrói o roteiro. Não adianta escrever antes do briefing.",
-      "notes": "Aberto em 25/11/2026 (conversa Leo × Messias)."
+      "notes": "Aberto em 25/11/2026 (conversa Leo × Messias). · 15/12: semanal de 11/12. Caminho definido: reunião com a família em 17/12 para eles apresentarem as ideias e o time bater o martelo. Escrever antes é trabalho perdido."
     },
     {
       "id": "SON-16",
@@ -1203,11 +1203,11 @@
       "area": "Planejamento",
       "title": "Trazer o Guilherme e a Flávia para a discussão do CRM antes de decidir construir ou comprar",
       "assignee": "Léo / Messias",
-      "deadline": "12/12/2026",
+      "deadline": "18/12/2026",
       "priority": "Alta",
       "status": "Pendente",
       "context": "Decisão de 25/11: não contar a ideia antes de ter o Guilherme dentro — ele precisa comprar a ideia e talvez ser parte do projeto. A Flávia tem muita vivência comercial e vende bem; agrega na discussão. Ordem definida: primeiro o Guilherme, depois a Flávia.",
-      "notes": "Aberto em 25/11/2026. Também foi levantado o Matheus (ex-Ploomes) como alguém que conhece o sistema antigo por dentro."
+      "notes": "Aberto em 25/11/2026. Também foi levantado o Matheus (ex-Ploomes) como alguém que conhece o sistema antigo por dentro. · 15/12: revisão do painel na semanal de 11/12. Reunião do CRM ficou para 18/12, 15h, na Jussara."
     },
     {
       "id": "CRM-09",
@@ -1231,9 +1231,9 @@
       "assignee": "Léo / Felipe (EDC)",
       "deadline": "05/12/2026",
       "priority": "Alta",
-      "status": "Em Andamento",
+      "status": "Concluído",
       "context": "A Luana já foi ao Rio, produziu o material e voltou. Agora falta definir o formato da captação da viagem aos EUA. Discussão de 25/11: 4 diárias a US$ 100, cerca de US$ 650 no total — a avaliação é fechar umas 2 diárias e usar o que ela mesma produzir. O que importa é retratar o momento, não o resultado do torneio.",
-      "notes": "01/12: a Luana já está nos EUA — cada dia sem formato definido é material que não volta. Aberto em 25/11/2026."
+      "notes": "01/12: a Luana já está nos EUA — cada dia sem formato definido é material que não volta. Aberto em 25/11/2026. · 15/12: revisão do painel na semanal de 11/12. Viagem da Luana resolvida: ela está nos EUA, foi vice-campeã e já tem 2 propostas de faculdade."
     },
     {
       "id": "SON-17",
@@ -1257,9 +1257,9 @@
       "assignee": "Léo / Messias",
       "deadline": "11/12/2026",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Concluído",
       "context": "Reunião juntada no retorno do Messias: semanal Ventura + mensal de performance, das 14h às 17h. A mensal com a Culturall havia sido remarcada para 11/12.",
-      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco). · 15/12: revisão do painel na semanal de 11/12. Reunião realizada em 11/12, 14h–17h."
     },
     {
       "id": "ACT-33",
@@ -1268,11 +1268,11 @@
       "area": "Sonhos",
       "title": "Agendar reunião com a família do Sítio Santa Terra (3 atos + equipe de comunicação)",
       "assignee": "Tchuco / Messias",
-      "deadline": "11/12/2026",
+      "deadline": "17/12/2026",
       "priority": "Alta",
-      "status": "Pendente",
+      "status": "Em Andamento",
       "context": "Família aprovou os 3 atos e trouxe referências. A reunião define a temática principal antes de fechar o roteiro definitivo. Chamar a família + equipe de comunicação. Decisão do agendamento fica na reunião de 11/12.",
-      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco). · 15/12: revisão do painel na semanal de 11/12. Reunião marcada para quinta 17/12 — a família apresenta as ideias do roteiro e o time bate o martelo."
     },
     {
       "id": "ACT-34",
@@ -1357,13 +1357,13 @@
       "topicNumber": 12,
       "topicTitle": "Brindes Corporativos e Kit Trade (Mochilas de Fim de Ano)",
       "area": "MaxPro",
-      "title": "Avaliar com o Tchuco o lote de 300 mochilas de fim de ano e definir próximos passos",
+      "title": "Testar a arte da caixa das 300 mochilas e fechar a temática (esporte/proteína)",
       "assignee": "Léo / Tchuco",
-      "deadline": "05/12/2026",
+      "deadline": "19/12/2026",
       "priority": "Média",
       "status": "Pendente",
-      "context": "Lote de 300 mochilas para clientes e compradores do varejo como degustação de fim de ano. Leo e Tchuco avaliaram hoje a viabilidade e o custo antes de decidir.",
-      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco)."
+      "context": "A arte da caixa está pronta e vai ser testada; a suspeita é que a caixa ficou grande demais para embalar. A temática NÃO é mais institucional: vai puxar esporte e proteína, aproveitando a mochila como mídia do MaxPro.",
+      "notes": "Criada na reunião de 01/12 (Leo, Messias e Tchuco). · 15/12: semanal de 11/12. Redirecionado: testar a caixa e virar a temática para esporte/proteína."
     },
     {
       "id": "SON-18",
@@ -1375,8 +1375,8 @@
       "deadline": "15/12/2026",
       "priority": "Crítica",
       "status": "Pendente",
-      "context": "Medida definida em 11/12: bumbo de 20\". Falta comunicar a Cate e receber a confirmação da reserva — o estoque da Odery é volátil, então quanto antes, melhor. NÃO perguntar à Malu (é surpresa): a medida veio pelo professor Marcos Sabino.",
-      "notes": "Criada na reunião com a Odery (11/12/2026). · 11/12: Leo definiu bumbo 20\"."
+      "context": "A única medida que a Odery precisa é o bumbo — o resto do kit é padrão. Leo confirmou com o Marcos Sabino: 20\", que é o que ela toca hoje. A dúvida do 22\" veio de um modelo de acabamento diferente que a Odery mostrou; não é o caso. O estoque é volátil: assim que a Cate tiver a medida, ela reserva.",
+      "notes": "Criada na reunião com a Odery (11/12/2026). · 15/12: medida confirmada em 20\" (Marcos Sabino); falta a Cate confirmar a reserva."
     },
     {
       "id": "SON-19",
@@ -1402,7 +1402,98 @@
       "priority": "Crítica",
       "status": "Pendente",
       "context": "A Cate fechou verbalmente, mas disse que vai \"levar ao marketing\". O combinado na reunião é que ela recebe o material antes de autorizar gravações com a Malu. Sem termo por escrito, o \"sim\" de marketing não é compromisso — e a série fica sem instrumento se a Odery recuar.",
-      "notes": "Criada na reunião com a Odery (11/12/2026)."
+      "notes": "Criada na reunião com a Odery (11/12/2026). · 15/12: revisão do painel na semanal de 11/12. Contrapartida combinada: logo da Odery nas gravações da visita, na entrega da bateria e no fim do episódio."
+    },
+    {
+      "id": "MAX-09",
+      "topicNumber": 13,
+      "topicTitle": "Influenciadores — Mel, Nathalia e squad",
+      "area": "Influência",
+      "title": "Criar memorando de boas práticas para os influenciadores (capa, legenda, hashtags, formato)",
+      "assignee": "Léo",
+      "deadline": "09/01/2027",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "Cada influenciador entrega num padrão diferente — um manda 1min30, outro manda 17 segundos, um manda com legenda, outro sem. O memorando padroniza o que vem junto do material e reduz o retrabalho. Leo quer mandar para todos, não só para a Mel. O Fabrício (vídeo) também oscila e entra na conversa.",
+      "notes": "15/12: criada na semanal de 11/12."
+    },
+    {
+      "id": "MAX-10",
+      "topicNumber": 13,
+      "topicTitle": "Influenciadores — Mel, Nathalia e squad",
+      "area": "Influência",
+      "title": "Avaliar parceria com a atleta paralímpica Cátia e enviar kit MaxPro como teste",
+      "assignee": "Messias",
+      "deadline": "09/01/2027",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "Ela procurou o Messias no Instagram pedindo patrocínio/parceria e insistiu várias vezes. Atleta paralímpica, formada em educação física e fisioterapia, de São Paulo. Tem poucos seguidores e disse ter vergonha de gravar. A decisão foi não prometer nada: mandar um kit e avaliar o retorno — Leo autorizou \"vamos fazer o MaxPro, manda pra ela aí e a gente vê o que acontece\".",
+      "notes": "15/12: criada na semanal de 11/12."
+    },
+    {
+      "id": "MAX-11",
+      "topicNumber": 25,
+      "topicTitle": "MaxPro — campanha de lançamento (janeiro)",
+      "area": "MaxPro",
+      "title": "Calcular a proteína e as calorias do mousse feito com MaxPro para usar no conteúdo",
+      "assignee": "Léo / Messias",
+      "deadline": "15/01/2027",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "A receita (mousse com MaxPro e 3–4 claras) é considerada funcional e boa de imagem. Falta o número por porção, que o Leo quer calcular com a Gisela ou a Bianca e conferir depois contra o resultado. Só entra no conteúdo com o número certo.",
+      "notes": "15/12: criada na semanal de 11/12."
+    },
+    {
+      "id": "GER-14",
+      "topicNumber": 1,
+      "topicTitle": "Agenda de Reuniões e Cronograma",
+      "area": "Institucional",
+      "title": "Fechar a agenda de reuniões do fim do ano (17/12, 18/12 e 22/12)",
+      "assignee": "Léo",
+      "deadline": "17/12/2026",
+      "priority": "Crítica",
+      "status": "Pendente",
+      "context": "Quinta 17/12 às 14h: reunião do time, a última antes do recesso — encaixar junto a reunião com a família do Sítio Santa Terra. Sexta 18/12 às 15h, na Jussara: reunião do CRM com a Flávia (e o Guilherme). Dia 22/12: o novo presidente da Tetra Pak Brasil visita a empresa. Equipe volta em 04/01.",
+      "notes": "Criada na semanal de 11/12."
+    },
+    {
+      "id": "GER-15",
+      "topicNumber": 28,
+      "topicTitle": "Painel — melhorias e rotina",
+      "area": "Planejamento",
+      "title": "Fazer o acompanhamento dos gastos de mídia conversar com os indicadores de resultado",
+      "assignee": "Léo / Gabriel",
+      "deadline": "30/01/2027",
+      "priority": "Média",
+      "status": "Pendente",
+      "context": "O Leo quer ligar os painéis de investimento em mídia aos indicadores de resultado, com índice de retorno por ação, para conseguir avaliar o ROI. Ideia: uma reunião depois que o modelo estiver desenhado. O relatório de investimento se mantém, mas não fecha a conta sozinho.",
+      "notes": "15/12: criada na semanal de 11/12."
+    },
+    {
+      "id": "CAD-10",
+      "topicNumber": 18,
+      "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
+      "area": "Institucional",
+      "title": "Despachar os kits do Juju Lovers na semana de 15/12 (15 dos 17 endereços confirmados)",
+      "assignee": "Paulo",
+      "deadline": "19/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "A lista de endereços está 100% fechada menos 2 — os dois restantes são funcionários da própria Jussara, dá para entregar na mão. A ideia é mandar na semana de 15/12 para chegar perto do Natal, junto com a cartinha. Ninguém manifestou retorno até agora; a aposta é que o retorno aparece quando os kits chegarem.",
+      "notes": "15/12: criada na semanal de 11/12."
+    },
+    {
+      "id": "CAD-11",
+      "topicNumber": 18,
+      "topicTitle": "Pauta em aberto — mascote, Juju Lovers, Impulso e Movimento J",
+      "area": "Institucional",
+      "title": "Levar o planejamento de redes sociais de janeiro para a Gabi na semana de 15/12",
+      "assignee": "Léo / Gabriel",
+      "deadline": "19/12/2026",
+      "priority": "Alta",
+      "status": "Pendente",
+      "context": "O conteúdo já está programado até 09/01, mas o planejamento precisa ser apresentado antes da virada — a Gabi apresentará resultados logo no início de janeiro. Inclui o bloco de influência que o Leo quer mostrar na mesma semana. A reunião de performance da Culturall foi realizada em 11/12.",
+      "notes": "15/12: criada na semanal de 11/12."
     }
   ],
   "ata": {
@@ -1439,5 +1530,5 @@
     "31": "Reunião Leo + Messias de 06/11 sobre o dashboard. Alterações pedidas: (1) notificar o time quando alguém alterar um card — alerta no card e depois por e-mail; (2) acompanhamento do planejamento dentro da ferramenta, com alertas 2-3 meses antes da execução; (3) renomear a frente SPRIM para «Proteína do Leite»; (4) consolidar o tópico Planejamento (esqueletos duplicados viram um; itens fora de escopo saem; nota de dezembro sai da lista do time); (5) tutorial do painel na reunião de abertura da semana que vem; (6) áudio nas reuniões: máx. 15 min (20MB) ou subir a transcrição. <b>Decisão do Leo (17h49):</b> aprovadas 1, 2, 4 e 5. A 3 (renomear SPRIM) NÃO será feita.",
     "32": "Itens operacionais do Leo que não pertencem ao planejamento do time: filtrar prioridades da pauta, verificar agenda do Guilherme e emitir nota de dezembro da Ventura. Movidos em 06/11 a pedido do Messias para deixar o tópico Planejamento só com o que é de fato planejamento."
   },
-  "atualizado": "11/12/2026"
+  "atualizado": "15/12/2026"
 }
